@@ -6,3 +6,5 @@ android/proguard.cfg
 android/local.properties
 unity/Library
 unity/Temp
+config.bat
+node_modules
